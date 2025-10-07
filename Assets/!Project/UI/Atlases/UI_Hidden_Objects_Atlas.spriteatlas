@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_Hidden_Objects_Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: c22a03e69c133d94c86f8d77be7d01ea, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 3d259c17a58138f488c7b2ead27712a5, type: 3}
+  - {fileID: 21300000, guid: 80d31bf78f54d5f4d8a5b37ff79fda9b, type: 3}
+  - {fileID: 21300000, guid: 5da75118dde3c2341b71d25ebe715959, type: 3}
+  - {fileID: 21300000, guid: 05b4eaa9ec5ca2a45ae576c4ab64ed14, type: 3}
+  - {fileID: 21300000, guid: 390cac5a4c10af445a6a7ea05b5f95bc, type: 3}
+  - {fileID: 21300000, guid: 306a8f0db79d11a4f82c3894bc612473, type: 3}
+  - {fileID: 21300000, guid: 6df7921f53696194fa1b7dff38236a30, type: 3}
+  - {fileID: 21300000, guid: 6923c76f5eacb3f43a181021d85d2c79, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - UI_Hidden_Object_2
+  - UI_Hidden_Object_1
+  - UI_Hidden_Object_8
+  - UI_Hidden_Object_7
+  - UI_Hidden_Object_5
+  - UI_Hidden_Object_3
+  - UI_Hidden_Object_6
+  - UI_Hidden_Object_4
+  m_RenderDataMap: {}
+  m_Tag: UI_Hidden_Objects_Atlas
+  m_IsVariant: 0

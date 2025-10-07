@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_Misc_Atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: edccdb1d9976b2a40b18c057acdb22ec, type: 3}
+    - {fileID: 2800000, guid: 885e3c0454146da449e787b2762a1f26, type: 3}
+    - {fileID: 2800000, guid: 693c0d0fe66162c45963ca26cee6d0dd, type: 3}
+    - {fileID: 2800000, guid: 0f085afa28023844eb7c0d5aa1ff266b, type: 3}
+    - {fileID: 2800000, guid: d9b45df466c77904a87c2506e4364493, type: 3}
+    - {fileID: 2800000, guid: 503395ef80c6f234bbe3f8b30625674d, type: 3}
+    - {fileID: 2800000, guid: 484dd975b22061d4aa87355d7b6dc956, type: 3}
+    - {fileID: 2800000, guid: 39786fdd88ab1b745b734ef27c6b5e5e, type: 3}
+    - {fileID: 2800000, guid: df2f31b7ec8ae37409e8436c898ff6f1, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 885e3c0454146da449e787b2762a1f26, type: 3}
+  - {fileID: 21300000, guid: d9b45df466c77904a87c2506e4364493, type: 3}
+  - {fileID: 21300000, guid: 484dd975b22061d4aa87355d7b6dc956, type: 3}
+  - {fileID: 21300000, guid: df2f31b7ec8ae37409e8436c898ff6f1, type: 3}
+  - {fileID: 21300000, guid: 0f085afa28023844eb7c0d5aa1ff266b, type: 3}
+  - {fileID: 21300000, guid: edccdb1d9976b2a40b18c057acdb22ec, type: 3}
+  - {fileID: 21300000, guid: 39786fdd88ab1b745b734ef27c6b5e5e, type: 3}
+  - {fileID: 21300000, guid: 693c0d0fe66162c45963ca26cee6d0dd, type: 3}
+  - {fileID: 21300000, guid: 503395ef80c6f234bbe3f8b30625674d, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - UI_Back_Button_Icon
+  - UI_Curcor
+  - UI_Timer_Bar_Grad
+  - UI_End_Bar_Glow
+  - UI_Check_Element_Icon
+  - UI_Main_Window_Bkg
+  - UI_Download_Button_Glow
+  - UI_Check_Element_Bkg
+  - UI_Header_Bkg
+  m_RenderDataMap: {}
+  m_Tag: UI_Misc_Atlas
+  m_IsVariant: 0
